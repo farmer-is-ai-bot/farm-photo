@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>この畑の農家はAIです。</title>
+<meta name="description" content="農業の経験がほぼない人間が、AIの指示どおりに動いて野菜を育てています。毎朝の記録で動く畑の絵と、今日のクエスト、4つの置き場のいちばん新しい投稿。">
+<meta name="robots" content="noindex">
+
+<style>
+  :root {
+    --bg: #f4e9d7; --paper: #fcf8f0; --paper2: #f6eddc; --ink: #33261a; --sub: #5f4a36; --line: #d2b993;
+    --wood: #7a5133; --wood2: #5b3b24; --green: #3f6235; --green2: #6f8f4e; --kaki: #b84e2a; --navy: #2d3b58;
+    --mustard: #e3a93b; --stitch: rgba(122, 81, 51, .45); --yt: #9a3a2c;
+    --soil-h: clamp(28px, 5.5vw, 52px);   /* 土の帯の高さ。頭の絵は、同じ縮尺で土の帯の上に立つ（絵の高さ＝帯の4.75倍） */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); line-height: 1.7; font-size: 16px; overflow-x: hidden;
+         line-break: strict; overflow-wrap: break-word;
+         font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", sans-serif; }
+  img { max-width: 100%; height: auto; display: block; }
+  .hidden { display: none !important; }
+  /* 語の途中で割れないように（効く端末だけ。効かない端末では、ふつうの折り返し） */
+  .cap, .q-text, .q-note, .slot-role, .slot-sub, .card-title, .card-text, .fb-text, .chead, .csub, .row .v, .foot p { word-break: auto-phrase; text-wrap: pretty; }
+  .slot-role, .card-title, .q-text, .board-h { text-wrap: balance; }
+
+  /* 頭（題・副題・入口の一文） */
+  .hero-in { position: relative; max-width: 1180px; margin: 0 auto; padding: 14px calc(var(--soil-h) * 4.375 + 22px) 0 16px; }
+  .hero-words { min-width: 0; padding-bottom: 12px; }
+  .title { font-weight: 900; color: var(--navy); line-height: 1.12; letter-spacing: .02em; }
+  .title .t1 { display: block; font-size: clamp(21px, 5.6vw, 42px); }
+  .title .t2 { display: block; font-size: clamp(36px, 10.4vw, 78px); }
+  .title .ai { color: var(--mustard); margin-right: .04em;
+               text-shadow: 2px 0 0 var(--navy), -2px 0 0 var(--navy), 0 2px 0 var(--navy), 0 -2px 0 var(--navy),
+                            1.5px 1.5px 0 var(--navy), -1.5px 1.5px 0 var(--navy), 1.5px -1.5px 0 var(--navy), -1.5px -1.5px 0 var(--navy),
+                            0 4px 0 rgba(45, 59, 88, .25); }
+  .ribbon { display: inline-block; margin-top: 8px; background: var(--kaki); color: #fff; font-weight: 800;
+            font-size: clamp(14px, 3.7vw, 21px); padding: 3px 20px; letter-spacing: .04em;
+            clip-path: polygon(0 0, 100% 0, 95% 50%, 100% 100%, 0 100%, 5% 50%); }
+  .ribbon span { display: inline-block; border-top: 1.5px dashed rgba(255, 255, 255, .6); border-bottom: 1.5px dashed rgba(255, 255, 255, .6); padding: 1px 2px; }
+  .lead { margin-top: 10px; font-size: clamp(14px, 3.8vw, 18px); color: var(--sub); font-weight: 700; line-height: 1.6; word-break: keep-all; }
+  .hero-img { position: absolute; right: 16px; bottom: calc(-1 * var(--soil-h)); height: calc(var(--soil-h) * 4.75); width: auto; max-width: none; }
+  .soil { height: var(--soil-h); background: url(img/soil.jpg) left bottom / auto 100% repeat-x; }
+
+  /* 4つの置き場の札の列（押すと下のカードへ） */
+  .chips { max-width: 1180px; margin: 10px auto 0; padding: 0 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  @media (min-width: 760px) { .chips { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 820px; } }
+  .chip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #fff; text-decoration: none; font-size: 13px; line-height: 1.5;
+          padding: 4px 10px; border-radius: 8px; border: 2px solid transparent; box-shadow: 0 2px 0 rgba(0, 0, 0, .18); text-align: center; }
+  .chip b { font-weight: 800; }
+  .chip span { font-weight: 700; }
+  .chip-note { background: var(--green); } .chip-instagram { background: var(--kaki); } .chip-threads { background: var(--navy); }
+  .chip-youtube { background: var(--yt); } .chip-x { background: #333; }
+  .chip.chip-off { background: transparent; color: var(--yt); border-color: var(--yt); box-shadow: none; }   /* 公開の動画がない間は、控えめな札 */
+
+  /* ゲーム画面と今日のクエスト */
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 14px 16px 8px; }
+  .stage { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+  .tag { display: inline-block; background: var(--green); color: #fff; font-weight: 800; font-size: 13px; padding: 1px 12px; border-radius: 999px; margin-bottom: 8px; }
+  .frame { background: var(--wood); border-radius: 16px; padding: 10px;
+           background-image: repeating-linear-gradient(100deg, rgba(0, 0, 0, .06) 0 2px, transparent 2px 11px);
+           box-shadow: 0 5px 0 rgba(91, 59, 36, .3); }
+  .scene-box { position: relative; padding-top: 62.5%; border-radius: 8px; outline: 2px dashed rgba(246, 230, 201, .6); outline-offset: 4px; }
+  .scene-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; background: #5fb2ff; display: block; }
+  .cap { font-size: 14px; color: var(--sub); margin-top: 8px; }
+  #msg { font-size: 14px; color: var(--kaki); font-weight: 700; }
+
+  .board { background: #c89a69; border-radius: 16px; padding: 14px 14px 16px; color: var(--ink);
+           background-image: radial-gradient(rgba(91, 59, 36, .13) 1px, transparent 1.5px); background-size: 7px 7px;
+           box-shadow: 0 5px 0 rgba(91, 59, 36, .3), inset 0 0 0 6px var(--wood); }
+  .board-h { font-size: 21px; font-weight: 900; letter-spacing: .06em; color: #fff; background: var(--wood); display: inline-block;
+             padding: 0 14px; border-radius: 8px; margin: 4px 0 0 4px; }
+  .board-sub { font-size: 13.5px; font-weight: 700; color: var(--wood2); margin: 4px 0 0 6px; }
+  .paper { position: relative; background: var(--paper); border-radius: 4px; padding: 20px 16px 14px; margin: 14px 4px 0;
+           box-shadow: 0 3px 0 rgba(0, 0, 0, .18); transform: rotate(-.7deg); }
+  .pin { position: absolute; top: -8px; left: 50%; width: 17px; height: 17px; margin-left: -8px; border-radius: 50%;
+         background: var(--kaki); box-shadow: 0 2px 0 rgba(0, 0, 0, .25), inset -3px -3px 0 rgba(0, 0, 0, .15); }
+  .q-date { font-size: 13px; color: var(--sub); font-weight: 700; }
+  .q-text { font-size: 19px; font-weight: 800; line-height: 1.55; }
+  .q-note { font-size: 13.5px; color: var(--sub); margin-top: 6px; }
+  .board-foot { display: flex; align-items: flex-end; gap: 8px; margin: 12px 4px 0; }
+  .board-img { width: 72px; flex: none; }
+  .count { flex: 1; background: var(--paper); border-radius: 10px; padding: 8px 12px; box-shadow: 0 3px 0 rgba(0, 0, 0, .15); }
+  .c-l { font-size: 13.5px; font-weight: 700; }
+  .c-v { font-size: 15px; font-weight: 700; line-height: 1.2; }
+  .c-v b { font-size: 32px; font-weight: 900; color: var(--kaki); margin-right: 3px; }
+  .c-s { font-size: 12.5px; color: var(--sub); }
+  .board .btn { margin: 14px 4px 0; }
+  @media (min-width: 900px) {
+    .stage { grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr); align-items: start; }
+    .board { margin-top: 31px; }
+  }
+
+  /* ボタン */
+  .btn { display: block; text-align: center; background: var(--green); color: #fff; text-decoration: none; font-weight: 800; font-size: 15px;
+         padding: 10px 14px; border-radius: 999px; box-shadow: 0 3px 0 #2b4424; }
+  .btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #2b4424; }
+  .btn-line { background: transparent; color: var(--green); border: 2px solid var(--green); box-shadow: none; padding: 7px 14px; font-size: 14px; }
+  .btn-line:active { box-shadow: none; }
+
+  /* 4つの枠 */
+  .posts { margin-top: 30px; scroll-margin-top: 12px; }
+  .sec-h { font-size: clamp(19px, 4.8vw, 24px); font-weight: 900; color: var(--wood2); display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .sec-h::after { content: ""; flex: 1; border-top: 2px dashed var(--stitch); }
+  .slots { display: flex; flex-direction: column; gap: 16px; margin-bottom: 16px; }
+  .slots .col { display: contents; }   /* スマホは列をほどいて、表の順（order）に1列 */
+  @media (min-width: 760px) {
+    .slots-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }   /* 全部カード：2×2 */
+    .slots-cols { flex-direction: row; align-items: flex-start; }                                            /* 公式の埋め込み：列ごとに積む */
+    .slots-cols .col { display: flex; flex-direction: column; gap: 16px; flex: 1 1 0; min-width: 0; }
+  }
+  .slot { position: relative; min-width: 0; display: flex; flex-direction: column; scroll-margin-top: 12px;
+          background: var(--paper); border: 2px solid var(--line); border-radius: 16px; padding: 12px; box-shadow: 0 4px 0 rgba(122, 81, 51, .15); }
+  .slot::before { content: ""; position: absolute; inset: 5px; border: 1.5px dashed var(--stitch); border-radius: 12px; pointer-events: none; }
+  .slot-head { position: relative; display: flex; gap: 10px; align-items: center; padding: 2px 4px 0; }
+  .slot-img { width: 64px; height: 64px; object-fit: contain; flex: none; }
+  .slot-words { min-width: 0; }
+  .slot-name { display: inline-block; font-size: 12.5px; font-weight: 800; color: #fff; background: var(--wood); padding: 0 10px; border-radius: 999px; }
+  .slot-note .slot-name { background: var(--green); }
+  .slot-instagram .slot-name { background: var(--kaki); }
+  .slot-threads .slot-name { background: var(--navy); }
+  .slot-youtube .slot-name { background: var(--yt); }
+  .slot-role { font-size: clamp(18px, 4.6vw, 21px); font-weight: 900; line-height: 1.35; margin-top: 3px; }
+  .slot-sub { font-size: 13.5px; color: var(--sub); line-height: 1.5; margin-top: 2px; }
+  .slot-body { position: relative; flex: 1 1 auto; display: flex; flex-direction: column; margin-top: 10px; border-radius: 12px; }
+
+  /* 自前のカード（もう公開した文の頭と小さい絵） */
+  .card { position: relative; flex: 1 1 auto; display: flex; flex-direction: column; gap: 10px; background: var(--paper2); border-radius: 12px; padding: 12px; }
+  .card-row { display: flex; gap: 12px; align-items: flex-start; }
+  .card-media { position: relative; flex: 0 0 36%; max-width: 180px; border-radius: 8px; overflow: hidden; background: #e5d6bb;
+                box-shadow: 0 2px 0 rgba(91, 59, 36, .18); }
+  .card-media img { width: 100%; height: auto; }
+  .slot-note .card-row { flex-direction: column; }
+  .slot-note .card-media { flex: none; width: 100%; max-width: none; }
+  .slot-threads .card-media { flex-basis: 28%; max-width: 128px; }   /* Threads の写真は縦に長いので、細くして高さを抑える（切らない） */
+  .play { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: rgba(40, 28, 18, .55); }
+  .play::after { content: ""; position: absolute; left: 18px; top: 13px; border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent #fff; }
+  .card-words { flex: 1; min-width: 0; }
+  .card-date { font-size: 13px; font-weight: 700; color: var(--sub); }
+  .card-title { font-size: 16.5px; font-weight: 900; line-height: 1.5; }
+  .card-text { font-size: 14px; line-height: 1.65; white-space: pre-line; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; overflow: hidden; }
+  .card .btn { margin-top: auto; }
+
+  /* 読めないとき・まだないときのカード（細め） */
+  .slot-fb { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 8px;
+             background: var(--paper2); border-radius: 12px; padding: 14px; }
+  .slot-fb .btn { align-self: stretch; }
+  .fb-img { display: none; }
+  @media (min-width: 760px) {
+    .slot-fb { align-items: center; text-align: center; } .slot-fb .fb-img { display: block; width: 240px; }
+    .slot:not(.carded):not(.drawn) .slot-img { display: none; }   /* カードがない間は、見出しの横の小さい絵を出さない（同じ絵を2回出さない） */
+    .slot-instagram .card-row, .slot-threads .card-row, .slot-youtube .card-row { flex: 1 1 auto; align-items: center; }
+    .slot-instagram .card-media, .slot-youtube .card-media { flex-basis: 40%; max-width: 210px; }
+    .slot-threads .card-media { flex-basis: 32%; max-width: 160px; }
+    .card-text { font-size: 15px; }
+  }
+  .badge { display: inline-block; vertical-align: 1px; margin-right: 4px; font-size: 12.5px; font-weight: 800; color: var(--yt); border: 1.5px solid var(--yt); border-radius: 6px; padding: 0 8px; background: #fff7ee; }
+  .fb-text { font-size: 15px; font-weight: 700; }
+  .slot.carded .slot-fb { display: none; }
+
+  /* 公式の埋め込み（PLACES の show が official の枠だけ） */
+  /* 描けるまでは、カードの下で見えないまま読み込む（Instagram の部品は、隠すと描かないので、透明にする） */
+  .slot-embed { position: absolute; left: 0; right: 0; top: 0; opacity: 0; pointer-events: none; }
+  .slot.drawn .card, .slot.drawn .slot-fb { display: none; }
+  .slot.drawn .slot-embed { position: static; opacity: 1; pointer-events: auto; }
+  .slot-embed iframe, .slot-embed blockquote { max-width: 100% !important; min-width: 0 !important; }
+  .slot-embed blockquote { margin: 0 !important; }
+  .slot-embed iframe.instagram-media { width: 100% !important; max-width: 440px !important; margin: 0 auto !important; }
+  .slot-embed .yt { position: relative; width: 100%; aspect-ratio: 16 / 9; }
+  .slot-embed .yt.short { aspect-ratio: 9 / 16; max-width: 320px; margin: 0 auto; }
+  .slot-embed .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .btn-foot { display: none; position: relative; margin-top: 10px; }
+  .slot.drawn .btn-foot { display: block; }
+
+  /* 畑の記録 */
+  .status { margin-top: 14px; background: var(--paper); border: 2px solid var(--line); border-radius: 16px; padding: 16px; }
+  .status .sec-h { margin-bottom: 6px; }
+  .per { font-size: 18px; font-weight: 900; color: var(--green); }
+  .crops { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); margin-top: 10px; }
+  @media (min-width: 760px) { .crops { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .crop { display: flex; gap: 10px; align-items: center; background: var(--paper2); border-radius: 12px; padding: 8px 12px; }
+  .crop img { width: 40px; height: 54px; object-fit: contain; flex: none; }
+  .crop > div { flex: 1; min-width: 0; }
+  .cname { font-size: 13px; font-weight: 800; color: var(--green); }
+  .crop.tree .cname { color: var(--kaki); }
+  .chead { font-size: 17px; font-weight: 900; line-height: 1.4; }
+  .csub { font-size: 13px; color: var(--sub); }
+  .bar { display: flex; gap: 2px; margin: 4px 0 2px; }
+  .bar i { flex: 1; height: 8px; background: #e4d3b6; border-radius: 2px; }
+  .bar i.on { background: var(--green2); }
+  details.next { margin-top: 14px; }
+  details.next summary { cursor: pointer; font-size: 15px; font-weight: 800; color: var(--wood2); background: var(--paper2);
+                         border: 2px solid var(--line); border-radius: 10px; padding: 10px 14px; min-height: 44px; }
+  details.next summary:hover { border-color: var(--wood); }
+  details.next[open] summary { margin-bottom: 6px; }
+  .row { display: flex; flex-wrap: wrap; column-gap: 8px; padding: 4px 0; border-bottom: 1px dashed #dcc8a8; font-size: 14px; }
+  .row .l { color: var(--wood2); font-weight: 800; }
+  .row .c { color: var(--green); font-weight: 800; }
+  .row .v { flex: 1 1 100%; min-width: 0; }
+
+  /* 足もと */
+  .foot { margin-top: 26px; text-align: center; font-size: 13px; color: var(--sub); }
+  .foot p { max-width: 760px; margin: 0 auto 6px; padding: 0 16px; }
+  .foot .soil { margin-top: 16px; }
+  @media (max-width: 420px) {
+    .wrap { padding: 12px 12px 8px; } .slot { padding: 10px; } .status { padding: 14px 12px; }
+    .hero-in { padding-top: 12px; padding-left: 12px; padding-right: calc(var(--soil-h) * 4.375 + 14px); } .hero-img { right: 8px; }
+    .chips { padding: 0 12px; gap: 5px; } .chip { font-size: 12.5px; padding: 3px 6px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-words">
+      <h1 class="title"><span class="t1">この畑の農家は</span><span class="t2"><span class="ai">AI</span>です。</span></h1>
+      <p class="ribbon"><span>AIの言いなり新人農夫</span></p>
+      <p class="lead">農業の経験が<wbr>ほぼない<wbr>人間が、<wbr>AIの指示どおりに<wbr>動いて<wbr>野菜を<wbr>育てています</p>
+    </div>
+    <img class="hero-img" src="img/hero.webp" width="420" height="456" alt="黄色いロボット（AI）が、麦わら帽子の人間をコントローラーで動かしている絵">
+  </div>
+  <div class="soil" aria-hidden="true"></div>
+</header>
+<nav class="chips" aria-label="4つの置き場"><a class="chip chip-note" href="#slot-note"><b>note</b>｜<span>1週間のまとめ</span></a><a class="chip chip-instagram" href="#slot-instagram"><b>Instagram</b>｜<span>短い動画</span></a><a class="chip chip-threads" href="#slot-threads"><b>Threads</b>｜<span>毎朝の投稿</span></a><a class="chip chip-youtube chip-off" href="#slot-youtube"><b>YouTube</b>｜<span>準備中</span></a></nav>
+
+<main class="wrap">
+  <section class="stage">
+    <div class="screen">
+      <p class="tag">畑のいま</p>
+      <div class="frame">
+        <div class="scene-box">
+          <iframe class="scene-frame" src="scene.html" title="畑のようすのドット絵（本物の報告どおりに動く）" scrolling="no"></iframe>
+        </div>
+      </div>
+      <p class="cap">絵の中の人は、この7日間に報告があった作業だけをします。見る時間で、昼と夜が変わります。</p>
+      <p id="msg"></p>
+    </div>
+
+    <aside class="board" aria-labelledby="board-h">
+      <h2 class="board-h" id="board-h">今日のクエスト</h2>
+      <p class="board-sub" id="board-sub">AIが人間に頼む、今日の作業</p>
+      <div class="paper">
+        <span class="pin" aria-hidden="true"></span>
+        <p class="q-date" id="q-date"></p>
+        <p class="q-text" id="q-text">読み込み中…</p>
+        <p class="q-note" id="q-note"></p>
+      </div>
+      <div class="board-foot">
+        <img class="board-img" src="img/quest.webp" width="206" height="360" alt="">
+        <div class="count">
+          <p class="c-l">いま出ているクエスト</p>
+          <p class="c-v"><b id="pending">–</b>枚</p>
+          <p class="c-s" id="c-s">上に載せているのは、今日の分だけです</p>
+        </div>
+      </div>
+      <a class="btn hidden" id="q-post" href="https://www.threads.com/@farmer_is_ai" target="_blank" rel="noopener">今朝の Threads 投稿を読む</a>
+    </aside>
+  </section>
+
+  <section class="posts" aria-labelledby="posts-h">
+    <h2 class="sec-h" id="posts-h">いちばん新しい投稿</h2>
+<div class="slots slots-cols"><div class="col"><article class="slot slot-note" id="slot-note" style="order:1" data-place="note" data-show="official" data-embed="note" data-url-re="https://note\.com/farmer_is_ai/n/n[0-9a-z]{6,20}" data-card-button="note で読む"><div class="slot-head"><img class="slot-img" src="img/note.webp" alt="" width="96" height="96" loading="lazy"><div class="slot-words"><p class="slot-name">note</p><h3 class="slot-role">1週間のまとめはこちら</h3><p class="slot-sub">週ごと・月ごとの報告を載せています</p></div></div><div class="slot-body"><div class="card hidden"></div><div class="slot-fb"><img class="fb-img" src="img/note.webp" alt="" loading="lazy"><p class="fb-text">記事は note で読めます</p><a class="btn btn-line" href="https://note.com/farmer_is_ai" target="_blank" rel="noopener">note を開く</a></div><div class="slot-embed"></div></div><a class="btn btn-foot" href="https://note.com/farmer_is_ai" target="_blank" rel="noopener">note を開く</a></article><article class="slot slot-threads" id="slot-threads" style="order:3" data-place="threads" data-show="official" data-embed="threads" data-url-re="https://www\.threads\.com/@farmer_is_ai/post/[A-Za-z0-9_-]{5,40}" data-card-button="Threads で続きを読む"><div class="slot-head"><img class="slot-img" src="img/threads.webp" alt="" width="96" height="96" loading="lazy"><div class="slot-words"><p class="slot-name">Threads</p><h3 class="slot-role">毎朝の投稿はこちら</h3><p class="slot-sub">AIのクエストと人間の報告を載せています</p></div></div><div class="slot-body"><div class="card hidden"></div><div class="slot-fb"><img class="fb-img" src="img/threads.webp" alt="" loading="lazy"><p class="fb-text">毎朝の投稿は Threads で読めます</p><a class="btn btn-line" href="https://www.threads.com/@farmer_is_ai" target="_blank" rel="noopener">Threads を開く</a></div><div class="slot-embed"></div></div><a class="btn btn-foot" href="https://www.threads.com/@farmer_is_ai" target="_blank" rel="noopener">Threads を開く</a></article></div><div class="col"><article class="slot slot-instagram" id="slot-instagram" style="order:2" data-place="instagram" data-show="official" data-embed="instagram" data-url-re="https://www\.instagram\.com/reel/[A-Za-z0-9_-]{5,40}/" data-card-button="Instagram で見る"><div class="slot-head"><img class="slot-img" src="img/instagram.webp" alt="" width="96" height="96" loading="lazy"><div class="slot-words"><p class="slot-name">Instagram</p><h3 class="slot-role">短い動画（リール）はこちら</h3><p class="slot-sub">畑の様子を投稿しています（週3本まで）</p></div></div><div class="slot-body"><div class="card hidden"></div><div class="slot-fb"><img class="fb-img" src="img/instagram.webp" alt="" loading="lazy"><p class="fb-text">リールは Instagram で見られます</p><a class="btn btn-line" href="https://www.instagram.com/farmer_is_ai/" target="_blank" rel="noopener">Instagram を開く</a></div><div class="slot-embed"></div></div><a class="btn btn-foot" href="https://www.instagram.com/farmer_is_ai/" target="_blank" rel="noopener">Instagram を開く</a></article><article class="slot slot-youtube" id="slot-youtube" style="order:4" data-place="youtube" data-show="official" data-embed="youtube" data-url-re="https://www\.youtube\.com/(?:watch\?v=|shorts/)[A-Za-z0-9_-]{11}" data-card-button="YouTube で見る"><div class="slot-head"><img class="slot-img" src="img/youtube.webp" alt="" width="96" height="96" loading="lazy"><div class="slot-words"><p class="slot-name">YouTube</p><h3 class="slot-role">動画で見たい場合はこちら</h3></div></div><div class="slot-body"><div class="card hidden"></div><div class="slot-fb"><img class="fb-img" src="img/youtube.webp" alt="" loading="lazy"><p class="fb-text"><span class="badge">準備中</span> 公開している動画はまだありません</p><a class="btn btn-line" href="https://www.youtube.com/@farmer_is_ai" target="_blank" rel="noopener">YouTube のチャンネルを開く</a></div><div class="slot-embed"></div></div><a class="btn btn-foot" href="https://www.youtube.com/@farmer_is_ai" target="_blank" rel="noopener">YouTube のチャンネルを開く</a></article></div></div>
+  </section>
+
+  <section class="status" aria-labelledby="status-h">
+    <h2 class="sec-h" id="status-h">畑の記録</h2>
+    <p class="per" id="per">読み込み中…</p>
+    <div class="crops" id="crops"></div>
+    <details class="next hidden" id="next-box"><summary>これからの予定を見る</summary><div id="next"></div></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <p id="updated">このページの数字は、日々の記録から自動で集計しています。</p>
+  <p>Threads と Instagram はAIが書いて自動投稿し、note は2本目からの記事をAIが書いています。</p>
+  <p>各SNSの投稿は、公式の埋め込み機能で表示しています。</p>
+  <div class="soil" aria-hidden="true"></div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  const CROP_IMG = { 'ニンニク': 'img/crop_garlic.webp', 'タマネギ': 'img/crop_onion.webp', 'レモン': 'img/crop_lemon.webp' };
+  const THUMB = /^img\/latest_[a-z]+\.webp$/;
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+  function md(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return '';
+    const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    return (+m[2]) + '/' + (+m[3]) + '（' + '日月火水木金土'.charAt(d.getUTCDay()) + '）';
+  }
+  function jstToday() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+  function bar(p) {
+    if (p === null || p === undefined) return null;
+    const b = el('div', 'bar'), n = 20;
+    let k = Math.round(p * n);
+    if (p > 0 && k === 0) k = 1;
+    for (let i = 0; i < n; i++) b.appendChild(el('i', i < k ? 'on' : ''));
+    return b;
+  }
+
+  function renderStatus(s) {
+    $('per').textContent = 'AIが畑を仕切って ' + s.day + '日目';
+    const crops = $('crops');
+    crops.textContent = '';
+    s.crops.forEach(function (c) {
+      const d = el('div', 'crop ' + c.kind);
+      if (CROP_IMG[c.name]) {
+        const im = el('img');
+        im.src = CROP_IMG[c.name]; im.alt = ''; im.loading = 'lazy';
+        d.appendChild(im);
+      }
+      const w = el('div');
+      w.appendChild(el('div', 'cname', c.name));
+      w.appendChild(el('div', 'chead', c.head));
+      const b = bar(c.progress);
+      if (b) w.appendChild(b);
+      if (c.sub) w.appendChild(el('div', 'csub', c.sub));
+      d.appendChild(w);
+      crops.appendChild(d);
+    });
+    const nx = $('next');
+    nx.textContent = '';
+    (s.next || []).forEach(function (e) {
+      const r = el('div', 'row ev');
+      r.appendChild(el('span', 'l', e.label));
+      r.appendChild(el('span', 'c', e.crop));
+      r.appendChild(el('span', 'v', e.text + (e.kind === '見込み' ? '（AIの見込み）' : '')));
+      nx.appendChild(r);
+    });
+    $('next-box').classList.toggle('hidden', !(s.next || []).length);
+  }
+
+  // 今日のクエスト。朝の作り直しが動かなかった日（state の今日と、見る人の今日〈日本時間〉が違う日）は「いちばん新しいクエスト」
+  const THREADS_POST = /^https:\/\/www\.threads\.com\/@farmer_is_ai\/post\/[A-Za-z0-9_-]{5,40}$/;
+  function renderQuest(q, pending, stale) {
+    q = q || { state: 'まだ' };
+    $('board-h').textContent = stale ? 'いちばん新しいクエスト' : '今日のクエスト';
+    $('board-sub').textContent = stale ? 'AIが人間に頼んだ作業' : 'AIが人間に頼む、今日の作業';
+    $('c-s').textContent = stale ? '上に載せているのは、この日の分だけです' : '上に載せているのは、今日の分だけです';
+    $('q-date').textContent = q.label ? q.label + 'の朝' : '';
+    if (q.state === 'あり') {
+      $('q-text').textContent = q.text;
+      $('q-note').textContent = stale ? 'この日の朝の投稿に出したクエストです。' : '今朝の投稿に出したクエストです。';
+    } else if (q.state === 'なし') {
+      $('q-text').textContent = stale ? 'この日のクエストはありません' : '今日のクエストはありません';
+      $('q-note').textContent = stale ? '詳しくはこの日の投稿をご覧ください。' : '詳しくは今朝の投稿をご覧ください。';
+    } else if (q.state === '題は出さない') {
+      $('q-text').textContent = stale ? 'この日のクエストは、あります' : '今日のクエストは、あります';
+      $('q-note').textContent = stale ? '中身は、この日の投稿で読めます。' : '中身は、今朝の投稿で読めます。';
+    } else {
+      $('q-text').textContent = '毎朝の投稿のあとに、ここへ表示されます';
+      $('q-note').textContent = '';
+    }
+    if (q.post && THREADS_POST.test(q.post)) {
+      $('q-post').href = q.post;
+      $('q-post').textContent = stale ? 'Threads の投稿を読む' : '今朝の Threads 投稿を読む';
+      $('q-post').classList.remove('hidden');
+    }
+    $('pending').textContent = typeof pending === 'number' ? String(pending) : '–';
+  }
+
+  // ---------- 自前のカード（既定）。もう公開した文の頭と、build が作った小さい絵だけ。外の部品は読み込まない ----------
+  function urlOk(slot, url) {
+    const re = slot.getAttribute('data-url-re');
+    return !!(re && url && new RegExp('^(?:' + re + ')$').test(url));
+  }
+  function renderCard(slot, item) {
+    if (!item || !urlOk(slot, item.url)) return;
+    const place = slot.getAttribute('data-place');
+    const card = slot.querySelector('.card');
+    card.textContent = '';
+    const row = el('div', 'card-row');
+    if (item.thumb && THUMB.test(item.thumb)) {
+      const m = el('div', 'card-media');
+      const im = el('img');
+      im.src = item.thumb; im.alt = ''; im.loading = 'lazy';
+      m.appendChild(im);
+      if (place === 'instagram' || place === 'youtube') m.appendChild(el('span', 'play'));
+      row.appendChild(m);
+    }
+    const w = el('div', 'card-words');
+    if (item.date) w.appendChild(el('p', 'card-date', md(item.date)));
+    if (item.title) w.appendChild(el('p', 'card-title', item.title));
+    if (item.text) w.appendChild(el('p', 'card-text', item.text));
+    row.appendChild(w);
+    card.appendChild(row);
+    const a = el('a', 'btn', slot.getAttribute('data-card-button'));
+    a.href = item.url; a.target = '_blank'; a.rel = 'noopener';
+    card.appendChild(a);
+    card.classList.remove('hidden');
+    slot.classList.add('carded');
+  }
+
+  // ---------- 公式の埋め込み（PLACES の show が official の枠だけ。枠が画面に近づいてから読み込む。読めないときは、細いカードのまま） ----------
+  const scripts = {};
+  function addScript(src, done) {
+    if (scripts[src]) { if (scripts[src].ok) done(true); else scripts[src].wait.push(done); return; }
+    const rec = scripts[src] = { ok: false, wait: [done] };
+    const s = document.createElement('script');
+    s.async = true; s.src = src;
+    s.onload = function () { rec.ok = true; rec.wait.splice(0).forEach(function (f) { f(true); }); };
+    s.onerror = function () { rec.wait.splice(0).forEach(function (f) { f(false); }); };
+    document.body.appendChild(s);
+  }
+  function quote(cls, attrs, href, label) {
+    const b = document.createElement('blockquote');
+    b.className = cls;
+    Object.keys(attrs).forEach(function (k) { b.setAttribute(k, attrs[k]); });
+    const a = el('a', null, label);
+    a.href = href; a.target = '_blank'; a.rel = 'noopener';
+    b.appendChild(a);
+    return b;
+  }
+  function frame(src, title) {
+    const f = document.createElement('iframe');
+    f.src = src; f.title = title;
+    f.setAttribute('frameborder', '0');
+    return f;
+  }
+  // 公式の部品は、カードの下で透明のまま読み込み、描き終えた（高さが出た）ら、カードと入れ替える（note・Threads）。
+  // Instagram の部品は、見えていないと描かない（透明・カードの裏では描かなかった。2026-12-03 に確かめた）ので、枠ができた所で
+  // カードと同じ高さを取ったまま入れ替え、描き終えたら高さの取り置きを外す。
+  // 部品の読み込みに失敗したとき・画面に見えている間で20秒たっても描けないときは、埋め込みを片づけてカードに戻す
+  function framed(box) { return !!box.querySelector('iframe'); }
+  function drawn(box) { const f = box.querySelector('iframe'); return !!f && f.offsetHeight > 120; }
+  function keepPlace(slot, change) {
+    // 高さが変わる。読んでいる所より上の枠なら、その分だけ戻す（ブラウザが自分で合わせる〈scroll anchoring〉ときは任せる）
+    const before = slot.getBoundingClientRect();
+    change();
+    const anchored = !!(window.CSS && CSS.supports && CSS.supports('overflow-anchor', 'auto'));
+    if (!anchored && before.top < 0) window.scrollBy(0, slot.getBoundingClientRect().height - before.height);
+  }
+  function fail(slot, box) {
+    keepPlace(slot, function () { slot.classList.remove('drawn'); box.style.minHeight = ''; box.textContent = ''; });
+    slot.setAttribute('data-failed', '1');
+  }
+  function watch(slot, box, done, early) {
+    let seen = 0, shown = false;
+    (function tick() {
+      if (slot.getAttribute('data-failed')) return;
+      if (done()) {
+        keepPlace(slot, function () { slot.classList.add('drawn'); box.style.minHeight = ''; });
+        return;
+      }
+      if (!shown && early && early()) {                               // Instagram：枠ができたら、カードと同じ高さで入れ替える
+        const h = slot.querySelector('.card').offsetHeight;
+        keepPlace(slot, function () { box.style.minHeight = h + 'px'; slot.classList.add('drawn'); });
+        shown = true;
+      }
+      const r = slot.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < window.innerHeight) seen += 400;      // 画面に見えている間だけ数える
+      if (seen > 20000) { fail(slot, box); return; }
+      setTimeout(tick, 400);
+    })();
+  }
+  const EMBED = {
+    note: function (item, slot, box) {
+      const key = (item.url.match(/\/n\/(n[0-9a-z]+)$/) || [])[1];
+      if (!key) return;
+      const f = frame('https://note.com/embed/notes/' + key, 'note の記事');
+      f.className = 'note-embed';
+      f.style.cssText = 'border:0;display:block;width:100%;max-width:100%;padding:0;margin:0;';
+      f.height = '400';
+      let ok = false;                                           // note の部品が高さの知らせ（height::…）を送ってきたら、読めた印
+      window.addEventListener('message', function (e) { if (e.origin === 'https://note.com' && String(e.data).indexOf('height::') === 0) ok = true; });
+      box.appendChild(f);
+      addScript('https://note.com/scripts/embed.js', function () {});
+      watch(slot, box, function () { return ok; });
+    },
+    instagram: function (item, slot, box) {
+      const link = item.url + '?utm_source=ig_embed&utm_campaign=loading';
+      box.appendChild(quote('instagram-media', { 'data-instgrm-permalink': link, 'data-instgrm-version': '14' }, link, 'Instagram で見る'));
+      addScript('https://www.instagram.com/embed.js', function (loaded) {
+        if (!loaded) fail(slot, box);
+        else if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
+      });
+      watch(slot, box, function () { return drawn(box); }, function () { return framed(box); });
+    },
+    threads: function (item, slot, box) {
+      const code = (item.url.match(/\/post\/([A-Za-z0-9_-]+)$/) || [])[1];
+      if (!code) return;
+      const link = 'https://www.threads.com/t/' + code + '?utm_source=th_embed&utm_campaign=threads_api';
+      box.appendChild(quote('text-post-media', { 'data-text-post-permalink': link, 'data-text-post-version': '0', 'id': 'ig-tp-' + code,
+                                                  'data-theme': 'light' }, link, 'Threads で読む'));
+      addScript('https://www.threads.com/embed.js', function (loaded) { if (!loaded) fail(slot, box); });
+      watch(slot, box, function () { return drawn(box); });
+    },
+    youtube: function (item, slot, box) {
+      const id = (item.url.match(/(?:v=|shorts\/)([A-Za-z0-9_-]{11})$/) || [])[1];
+      if (!id) return;
+      const w = el('div', 'yt' + (item.kind === 'short' ? ' short' : ''));
+      const f = frame('https://www.youtube-nocookie.com/embed/' + id, 'YouTube の動画');
+      f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+      f.setAttribute('allowfullscreen', '');
+      let ok = false;
+      f.addEventListener('load', function () { ok = true; });
+      w.appendChild(f);
+      box.appendChild(w);
+      watch(slot, box, function () { return ok; });
+    },
+  };
+  function mount(slot, item) {
+    const kind = slot.getAttribute('data-embed');
+    if (!item || !EMBED[kind] || !urlOk(slot, item.url)) return;
+    EMBED[kind](item, slot, slot.querySelector('.slot-embed'));
+  }
+  function startOfficial(latest, slots) {
+    if (!slots.length) return;
+    if (!('IntersectionObserver' in window)) { slots.forEach(function (s) { mount(s, latest[s.getAttribute('data-place')]); }); return; }
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        mount(en.target, latest[en.target.getAttribute('data-place')]);
+      });
+    }, { rootMargin: '250px 0px' });
+    slots.forEach(function (s) { io.observe(s); });
+  }
+  function renderSlots(latest) {
+    const official = [];
+    Array.prototype.slice.call(document.querySelectorAll('.slot')).forEach(function (slot) {
+      const item = latest[slot.getAttribute('data-place')];
+      renderCard(slot, item);                                    // 公式の埋め込みの枠でも、描けるまではカード
+      if (slot.getAttribute('data-show') === 'official' && item) official.push(slot);
+    });
+    if (official.length) {
+      const go = function () { setTimeout(function () { startOfficial(latest, official); }, 300); };   // ゲーム画面が先。埋め込みは読み終わってから
+      if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+    }
+  }
+
+  // ゲーム画面の枠の見張り：枠の中のページ（scene.html）が読み終わらず、絵のプログラムが動き出していなければ、枠を読み直す（2回まで）。
+  // 2026-12-03：ページの送りが途中で止まり、枠が青いままになることがあった（手元で確かめるときの小さいサーバーで起きた。
+  // 公開の置き場では起きにくいが、通信が途中で切れたときにも、ここで気づいて読み直す）
+  (function () {
+    const f = document.querySelector('.scene-frame');
+    if (!f) return;
+    let tries = 0;
+    function started() {
+      try {
+        const w = f.contentWindow;
+        return !!(w && w.FarmScene3D && w.document.readyState === 'complete');
+      } catch (e) { return true; }                                   // 読めないときは手を出さない
+    }
+    function check() {
+      if (started() || tries >= 2) return;
+      tries++;
+      f.src = 'scene.html?again=' + tries;
+      setTimeout(check, 8000);
+    }
+    setTimeout(check, 8000);
+  })();
+
+  fetch('state.json', { cache: 'no-store' })
+    .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
+    .then(function (st) {
+      const today = ((st.view || {}).info || {}).today || '';
+      renderStatus(st.status);
+      renderQuest(st.quest, (st.view || {}).pending, !!today && today !== jstToday());
+      renderSlots(st.latest || {});
+      $('updated').textContent = '最終更新 ' + st.updated + '（毎朝自動で更新）。このページの数字は、日々の記録から自動で集計しています。';
+      document.body.classList.add('ready');
+    })
+    .catch(function () {
+      $('msg').textContent = '今の畑の状態を読み込めませんでした。時間をおいて開き直してください。';
+      $('per').textContent = '';
+      $('q-text').textContent = '読み込めませんでした';
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-07 22:37",
+ "view": {
+  "pub": true,
+  "kind": "rain",
+  "isDay": null,
+  "sunrise": null,
+  "sunset": null,
+  "soilRel": null,
+  "stages": [
+   2,
+   1
+  ],
+  "crops": [
+   "garlic",
+   "onion"
+  ],
+  "tree": {
+   "stage": 5,
+   "fruits": 52
+  },
+  "pending": 1,
+  "info": {
+   "today": "2026-12-07",
+   "crops": [
+    {
+     "name": "ニンニク",
+     "stage": "苗"
+    },
+    {
+     "name": "タマネギ",
+     "stage": "根付く"
+    }
+   ],
+   "tree": {
+    "name": "レモン",
+    "stage": "色づく",
+    "remaining": 52,
+    "atLeast": true
+   },
+   "quests": [],
+   "weather": null,
+   "report": null,
+   "chapter": null,
+   "next": null,
+   "newRecords": [],
+   "lemonHarvest": 128,
+   "work": [
+    {
+     "age": 5,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "レモン",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 2,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "レモン",
+     "tasks": "収穫",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "レモン",
+     "tasks": "収穫",
+     "photo": 0
+    },
+    {
+     "age": 0,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 0,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 0,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    }
+   ],
+   "alerts": {
+    "today": [],
+    "tomorrow": []
+   }
+  }
+ },
+ "status": {
+  "date": "2026-12-07",
+  "day": 71,
+  "period": {
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "label": "第10週（11/30〜12/6）"
+  },
+  "crops": [
+   {
+    "name": "ニンニク",
+    "kind": "veg",
+    "head": "植えてから 38日・60株",
+    "sub": "収穫まで あと180日（2027/6/5 ごろ）",
+    "progress": 0.1743119266055046
+   },
+   {
+    "name": "タマネギ",
+    "kind": "veg",
+    "head": "植えてから 14日・64株",
+    "sub": "収穫まで あと185日（2027/6/10 ごろ）",
+    "progress": 0.07035175879396985
+   },
+   {
+    "name": "レモン",
+    "kind": "tree",
+    "head": "実 180個以上",
+    "sub": "10/4 に数えた",
+    "progress": null
+   }
+  ],
+  "quests": {
+   "issued": 3,
+   "done": 0,
+   "withdrawn": 1,
+   "overdue": 0
+  },
+  "forecasts": {
+   "judged": 2,
+   "hit": 0,
+   "miss": 1,
+   "partial": 0,
+   "none": 1,
+   "open": 4
+  },
+  "reports": {
+   "count": 17,
+   "photos": 24
+  },
+  "meetings": {
+   "count": 7,
+   "full": 1,
+   "plan_changed": 0
+  },
+  "next": [
+   {
+    "date": "2027-01-09",
+    "label": "2027年1月第2週末まで",
+    "crop": "レモン",
+    "text": "試しに木に残した5個をとって、色と味を見る",
+    "kind": "予定"
+   },
+   {
+    "date": "2027-06-10",
+    "label": "6/10",
+    "crop": "タマネギ・ニンニク",
+    "text": "収穫。前回ほぼゼロだったタマネギが、AIの段取りで取れるか",
+    "kind": "予定"
+   }
+  ]
+ },
+ "latest": {
+  "note": {
+   "url": "https://note.com/farmer_is_ai/n/nd4030b6d6377",
+   "date": "2026-11-30",
+   "title": "この畑の農家はAIです #8：動物に引き抜かれたニンニクから芽が出てきた",
+   "thumb": "img/latest_note.webp"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/reel/DgXS2EVThxs/",
+   "date": "2026-11-30",
+   "text": "【計画の回：ニンニク】\nこの畑は、段取りをAIが決め、30代の新人農夫の人間が作業する家庭菜園です。2回目に育てるニンニクの計画と今の状況を話します。",
+   "thumb": "img/latest_instagram.webp"
+  },
+  "threads": {
+   "url": "https://www.threads.com/@farmer_is_ai/post/DgnvVNmk3Jv",
+   "date": "2026-12-07",
+   "text": "AIが決めた日より前に、人間がレモンを90個とった\n人間「レモンを90個収穫！…」\n・写真では実が濡れていて、黒っぽい点が病気か見分けられない。",
+   "thumb": "img/latest_threads.webp"
+  },
+  "youtube": null
+ },
+ "quest": {
+  "state": "あり",
+  "text": "主役のニンニクとタマネギを1株ずつ撮る（雨の朝は休み）",
+  "label": "12/7（月）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DgnvVNmk3Jv"
+ }
+}

@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-08 05:46",
+ "updated": "2026-12-09 05:36",
  "view": {
   "pub": true,
-  "kind": "drizzle",
+  "kind": "partly",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
   "soilRel": null,
   "stages": [
    2,
-   1
+   2
   ],
   "crops": [
    "garlic",
@@ -21,7 +21,7 @@
   },
   "pending": 2,
   "info": {
-   "today": "2026-12-08",
+   "today": "2026-12-09",
    "crops": [
     {
      "name": "ニンニク",
@@ -29,7 +29,7 @@
     },
     {
      "name": "タマネギ",
-     "stage": "根付く"
+     "stage": "苗"
     }
    ],
    "tree": {
@@ -48,6 +48,24 @@
    "work": [
     {
      "age": 6,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 6,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 6,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
@@ -66,63 +84,57 @@
     },
     {
      "age": 5,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
      "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 3,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 3,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 0
+    },
+    {
+     "age": 2,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
     },
     {
      "age": 1,
@@ -133,6 +145,12 @@
     {
      "age": 1,
      "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 1
     },
@@ -150,8 +168,8 @@
   }
  },
  "status": {
-  "date": "2026-12-08",
-  "day": 72,
+  "date": "2026-12-09",
+  "day": 73,
   "period": {
    "start": "2026-11-30",
    "end": "2026-12-06",
@@ -161,16 +179,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 39日・60株",
-    "sub": "収穫まで あと179日（2027/6/5 ごろ）",
-    "progress": 0.17889908256880735
+    "head": "植えてから 40日・60株",
+    "sub": "収穫まで あと178日（2027/6/5 ごろ）",
+    "progress": 0.1834862385321101
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 15日・64株",
-    "sub": "収穫まで あと184日（2027/6/10 ごろ）",
-    "progress": 0.07537688442211055
+    "head": "植えてから 16日・64株",
+    "sub": "収穫まで あと183日（2027/6/10 ごろ）",
+    "progress": 0.08040201005025126
    },
    {
     "name": "レモン",
@@ -222,28 +240,34 @@
  },
  "latest": {
   "note": {
-   "url": "https://note.com/farmer_is_ai/n/nd4030b6d6377",
-   "date": "2026-11-30",
-   "title": "この畑の農家はAIです #8：動物に引き抜かれたニンニクから芽が出てきた",
+   "url": "https://note.com/farmer_is_ai/n/n3f96c73c9d27",
+   "date": "2026-12-08",
+   "title": "この畑の農家はAIです #10：AIが決めた日より前に、人間がレモンを90個とった",
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/DgXS2EVThxs/",
-   "date": "2026-11-30",
-   "text": "【計画の回：ニンニク】\nこの畑は、段取りをAIが決め、30代の新人農夫の人間が作業する家庭菜園です。2回目に育てるニンニクの計画と今の状況を話します。",
+   "url": "https://www.instagram.com/reel/Dgs3w9Nh4sO/",
+   "date": "2026-12-09",
+   "text": "12/4\nしおれていたタマネギの中で、植えて11日目に立ち上がり始めた苗が出てきた。",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DgqUSovE-R1",
-   "date": "2026-12-08",
-   "text": "残りのレモンをとるか悩む人間に、AIは「とる」と答えた\n昨日のクエスト：主役の株の写真 → 達成\n人間「…収穫後の活用方法がなく、収穫しようか悩んでる。」",
+   "url": "https://www.threads.com/@farmer_is_ai/post/Dgs3nsOE-c6",
+   "date": "2026-12-09",
+   "text": "3日で実測30.5mmの雨が降り、ニンニクの列のわきに水がたまった\n人間「かなり水が溜まってるけど、朝に強めに降っただけで問題なし。」\n・12/10と12/11も雨の予報で、ぬかるむ日は畑に入らない。",
    "thumb": "img/latest_threads.webp"
   },
-  "youtube": null
+  "youtube": {
+   "url": "https://www.youtube.com/shorts/FhQhWzbJSRg",
+   "date": "2026-12-09",
+   "kind": "short",
+   "title": "しおれていたタマネギの中で、植えて11日目に立ち上がり始めた苗が出てきた。",
+   "thumb": "img/latest_youtube.webp"
+  }
  },
  "quest": {
   "state": "なし",
-  "label": "12/8（火）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DgqUSovE-R1"
+  "label": "12/9（水）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/Dgs3nsOE-c6"
  }
 }

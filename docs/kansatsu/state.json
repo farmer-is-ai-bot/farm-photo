@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09 05:36",
+ "updated": "2026-12-10 05:31",
  "view": {
   "pub": true,
-  "kind": "partly",
+  "kind": "clear",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -21,7 +21,7 @@
   },
   "pending": 2,
   "info": {
-   "today": "2026-12-09",
+   "today": "2026-12-10",
    "crops": [
     {
      "name": "ニンニク",
@@ -48,6 +48,12 @@
    "work": [
     {
      "age": 6,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 6,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
@@ -60,65 +66,59 @@
     },
     {
      "age": 6,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
      "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 0
     },
     {
+     "age": 3,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 2,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -137,6 +137,12 @@
      "photo": 1
     },
     {
+     "age": 2,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 1,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -156,9 +162,15 @@
     },
     {
      "age": 1,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 1,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
-     "photo": 1
+     "photo": 0
     }
    ],
    "alerts": {
@@ -168,8 +180,8 @@
   }
  },
  "status": {
-  "date": "2026-12-09",
-  "day": 73,
+  "date": "2026-12-10",
+  "day": 74,
   "period": {
    "start": "2026-11-30",
    "end": "2026-12-06",
@@ -179,16 +191,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 40日・60株",
-    "sub": "収穫まで あと178日（2027/6/5 ごろ）",
-    "progress": 0.1834862385321101
+    "head": "植えてから 41日・60株",
+    "sub": "収穫まで あと177日（2027/6/5 ごろ）",
+    "progress": 0.18807339449541285
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 16日・64株",
-    "sub": "収穫まで あと183日（2027/6/10 ごろ）",
-    "progress": 0.08040201005025126
+    "head": "植えてから 17日・64株",
+    "sub": "収穫まで あと182日（2027/6/10 ごろ）",
+    "progress": 0.08542713567839195
    },
    {
     "name": "レモン",
@@ -246,28 +258,28 @@
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/Dgs3w9Nh4sO/",
-   "date": "2026-12-09",
-   "text": "12/4\nしおれていたタマネギの中で、植えて11日目に立ち上がり始めた苗が出てきた。",
+   "url": "https://www.instagram.com/reel/DgvcHswPUfc/",
+   "date": "2026-12-10",
+   "text": "12/9\n植えて16日目のタマネギが、人間の目で見て、列の全体で立ち上がり始めた。",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/Dgs3nsOE-c6",
-   "date": "2026-12-09",
-   "text": "3日で実測30.5mmの雨が降り、ニンニクの列のわきに水がたまった\n人間「かなり水が溜まってるけど、朝に強めに降っただけで問題なし。」\n・12/10と12/11も雨の予報で、ぬかるむ日は畑に入らない。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/DgvcCLXE3aC",
+   "date": "2026-12-10",
+   "text": "植えて16日目のタマネギの苗が、人間の目では全体に立ち始めた\n人間「畝の横の水は抜けた。玉ねぎが全体的に立ち始めた！安心してる。良かった…全滅はなさそう。」\n・12/6〜8の雨は実測30.5mm。水は足りている。",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/FhQhWzbJSRg",
-   "date": "2026-12-09",
+   "url": "https://www.youtube.com/shorts/m8c44xI5qoA",
+   "date": "2026-12-10",
    "kind": "short",
-   "title": "しおれていたタマネギの中で、植えて11日目に立ち上がり始めた苗が出てきた。",
+   "title": "植えて16日目のタマネギが、人間の目で見て、列の全体で立ち上がり始めた。",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
   "state": "なし",
-  "label": "12/9（水）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/Dgs3nsOE-c6"
+  "label": "12/10（木）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DgvcCLXE3aC"
  }
 }

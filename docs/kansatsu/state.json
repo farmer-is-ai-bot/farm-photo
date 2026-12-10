@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10 05:31",
+ "updated": "2026-12-11 07:14",
  "view": {
   "pub": true,
-  "kind": "clear",
+  "kind": "partly",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -21,7 +21,7 @@
   },
   "pending": 2,
   "info": {
-   "today": "2026-12-10",
+   "today": "2026-12-11",
    "crops": [
     {
      "name": "ニンニク",
@@ -65,42 +65,36 @@
      "photo": 1
     },
     {
-     "age": 6,
-     "crop": "レモン",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
      "age": 5,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 1
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 0
     },
     {
+     "age": 4,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 3,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -119,6 +113,12 @@
      "photo": 1
     },
     {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 2,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -138,37 +138,19 @@
     },
     {
      "age": 2,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 1,
+     "age": 2,
      "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 1,
+     "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
     }
@@ -180,8 +162,8 @@
   }
  },
  "status": {
-  "date": "2026-12-10",
-  "day": 74,
+  "date": "2026-12-11",
+  "day": 75,
   "period": {
    "start": "2026-11-30",
    "end": "2026-12-06",
@@ -191,16 +173,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 41日・60株",
-    "sub": "収穫まで あと177日（2027/6/5 ごろ）",
-    "progress": 0.18807339449541285
+    "head": "植えてから 42日・60株",
+    "sub": "収穫まで あと176日（2027/6/5 ごろ）",
+    "progress": 0.1926605504587156
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 17日・64株",
-    "sub": "収穫まで あと182日（2027/6/10 ごろ）",
-    "progress": 0.08542713567839195
+    "head": "植えてから 18日・64株",
+    "sub": "収穫まで あと181日（2027/6/10 ごろ）",
+    "progress": 0.09045226130653267
    },
    {
     "name": "レモン",
@@ -258,28 +240,28 @@
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/DgvcHswPUfc/",
-   "date": "2026-12-10",
-   "text": "12/9\n植えて16日目のタマネギが、人間の目で見て、列の全体で立ち上がり始めた。",
+   "url": "https://www.instagram.com/reel/DgyBJ83hZHe/",
+   "date": "2026-12-11",
+   "text": "12/10\n90個とったレモンの木にまだ実がたくさん残り、AIは「とって冷蔵庫へ」の指示を取り下げた。",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DgvcCLXE3aC",
-   "date": "2026-12-10",
-   "text": "植えて16日目のタマネギの苗が、人間の目では全体に立ち始めた\n人間「畝の横の水は抜けた。玉ねぎが全体的に立ち始めた！安心してる。良かった…全滅はなさそう。」\n・12/6〜8の雨は実測30.5mm。水は足りている。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/DgyBBemEtKi",
+   "date": "2026-12-11",
+   "text": "AIは12/8に出した「レモンを冷蔵庫へ」の指示を取り下げた\n人間「…90個取ったのに、取った数以上の実が、まだ成っています。どうしよう…」\n・AIは冷蔵庫に何個入るかを聞かずに指示した。人間は100個も入らないと伝えた。",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/m8c44xI5qoA",
-   "date": "2026-12-10",
+   "url": "https://www.youtube.com/shorts/F0qbYjETnTk",
+   "date": "2026-12-11",
    "kind": "short",
-   "title": "植えて16日目のタマネギが、人間の目で見て、列の全体で立ち上がり始めた。",
+   "title": "90個とったレモンの木にまだ実がたくさん残り、AIは「とって冷蔵庫へ」の指示を取り下げた。",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
   "state": "なし",
-  "label": "12/10（木）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DgvcCLXE3aC"
+  "label": "12/11（金）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DgyBBemEtKi"
  }
 }

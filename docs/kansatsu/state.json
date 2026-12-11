@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11 08:23",
+ "updated": "2026-12-12 05:21",
  "view": {
   "pub": true,
-  "kind": "clear",
+  "kind": "partly",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -16,12 +16,12 @@
    "onion"
   ],
   "tree": {
-   "stage": 5,
+   "stage": 6,
    "fruits": 52
   },
   "pending": 2,
   "info": {
-   "today": "2026-12-11",
+   "today": "2026-12-12",
    "crops": [
     {
      "name": "ニンニク",
@@ -34,7 +34,7 @@
    ],
    "tree": {
     "name": "レモン",
-    "stage": "色づく",
+    "stage": "黄色い実",
     "remaining": 52,
     "atLeast": true
    },
@@ -48,35 +48,35 @@
    "work": [
     {
      "age": 6,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 6,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 6,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 1
     },
     {
-     "age": 5,
+     "age": 6,
      "crop": "レモン",
      "tasks": "収穫",
      "photo": 0
     },
     {
+     "age": 5,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 4,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -95,6 +95,12 @@
      "photo": 1
     },
     {
+     "age": 4,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
      "age": 3,
      "crop": "畑全体",
      "tasks": "見回り・観察",
@@ -114,43 +120,43 @@
     },
     {
      "age": 3,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 2,
+     "age": 3,
      "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 2,
+     "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
      "age": 1,
-     "crop": "レモン",
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 0
     }
@@ -162,8 +168,8 @@
   }
  },
  "status": {
-  "date": "2026-12-11",
-  "day": 75,
+  "date": "2026-12-12",
+  "day": 76,
   "period": {
    "start": "2026-11-30",
    "end": "2026-12-06",
@@ -173,16 +179,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 42日・60株",
-    "sub": "収穫まで あと176日（2027/6/5 ごろ）",
-    "progress": 0.1926605504587156
+    "head": "植えてから 43日・60株",
+    "sub": "収穫まで あと175日（2027/6/5 ごろ）",
+    "progress": 0.19724770642201836
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 18日・64株",
-    "sub": "収穫まで あと181日（2027/6/10 ごろ）",
-    "progress": 0.09045226130653267
+    "head": "植えてから 19日・64株",
+    "sub": "収穫まで あと180日（2027/6/10 ごろ）",
+    "progress": 0.09547738693467336
    },
    {
     "name": "レモン",
@@ -246,9 +252,9 @@
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DgyBBemEtKi",
-   "date": "2026-12-11",
-   "text": "AIは12/8に出した「レモンを冷蔵庫へ」の指示を取り下げた\n人間「…90個取ったのに、取った数以上の実が、まだ成っています。どうしよう…」\n・AIは冷蔵庫に何個入るかを聞かずに指示した。人間は100個も入らないと伝えた。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/Dg0ko_9k8Mq",
+   "date": "2026-12-12",
+   "text": "植えて43日目のニンニクの葉が伸びてきた\n人間「高さが出てきた。見てておもしろい！」\n・この7日間に降った雨（実測）は、土が乾いて減る分より多い。",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
@@ -260,8 +266,9 @@
   }
  },
  "quest": {
-  "state": "なし",
-  "label": "12/11（金）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DgyBBemEtKi"
+  "state": "あり",
+  "text": "レモンの木の写真を1枚だけ撮る（実はとらない）",
+  "label": "12/12（土）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/Dg0ko_9k8Mq"
  }
 }

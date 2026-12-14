@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14 05:59",
+ "updated": "2026-12-15 05:47",
  "view": {
   "pub": true,
-  "kind": "rain",
+  "kind": "clear",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -19,9 +19,9 @@
    "stage": 6,
    "fruits": 150
   },
-  "pending": 3,
+  "pending": 2,
   "info": {
-   "today": "2026-12-14",
+   "today": "2026-12-15",
    "crops": [
     {
      "name": "ニンニク",
@@ -66,81 +66,81 @@
     },
     {
      "age": 6,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 5,
+     "age": 6,
      "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 5,
+     "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
      "age": 4,
-     "crop": "レモン",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 3,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 3,
+     "age": 4,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 2,
+     "age": 3,
      "crop": "レモン",
      "tasks": "実を数える",
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 3,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
+    },
+    {
+     "age": 2,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
+     "tasks": "",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
     },
     {
      "age": 1,
@@ -156,8 +156,8 @@
   }
  },
  "status": {
-  "date": "2026-12-14",
-  "day": 78,
+  "date": "2026-12-15",
+  "day": 79,
   "period": {
    "start": "2026-12-07",
    "end": "2026-12-13",
@@ -167,16 +167,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 45日・60株",
-    "sub": "収穫まで あと173日（2027/6/5 ごろ）",
-    "progress": 0.20642201834862386
+    "head": "植えてから 46日・60株",
+    "sub": "収穫まで あと172日（2027/6/5 ごろ）",
+    "progress": 0.21100917431192662
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 21日・64株",
-    "sub": "収穫まで あと178日（2027/6/10 ごろ）",
-    "progress": 0.10552763819095477
+    "head": "植えてから 22日・64株",
+    "sub": "収穫まで あと177日（2027/6/10 ごろ）",
+    "progress": 0.11055276381909548
    },
    {
     "name": "レモン",
@@ -234,29 +234,29 @@
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/Dg5yZ-PBlWV/",
-   "date": "2026-12-14",
-   "text": "12/13\n『根もとで折れたタマネギ1株、AIはどうする？』",
+   "url": "https://www.instagram.com/reel/Dg8V3PWB_YW/",
+   "date": "2026-12-15",
+   "text": "12/14\n『寝ていたタマネギが立った、AIはどう見たか』",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/Dg5yR-9E3HS",
-   "date": "2026-12-14",
-   "text": "クエスト達成：タマネギの畝の定点写真\n人間「…1回噛まれたような折れ方してないか？…」\n・人間の報告では、定点は異常なし。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/Dg8Tk6jgWIF",
+   "date": "2026-12-15",
+   "text": "植えて21日、タマネギが立ったと報告\n昨日のクエスト：主役の株を1枚ずつ撮る → 一部\n人間「どの苗もちゃんと立ち上がった。うれしい。」",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/6Uqx50QB7ZI",
-   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/XXa-j2H0UKo",
+   "date": "2026-12-15",
    "kind": "short",
-   "title": "根もとで折れたタマネギ1株、AIはどうする？",
+   "title": "寝ていたタマネギが立った、AIはどう見たか",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
   "state": "あり",
-  "text": "決めた株を1つずつ毎朝撮る",
-  "label": "12/14（月）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/Dg5yR-9E3HS"
+  "text": "根もとで折れたタマネギと定点を撮る（12/15か16の朝）",
+  "label": "12/15（火）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/Dg8Tk6jgWIF"
  }
 }

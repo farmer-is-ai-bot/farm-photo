@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16 05:51",
+ "updated": "2026-12-17 05:54",
  "view": {
   "pub": true,
-  "kind": "clear",
+  "kind": "drizzle",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -19,9 +19,9 @@
    "stage": 6,
    "fruits": 150
   },
-  "pending": 3,
+  "pending": 2,
   "info": {
-   "today": "2026-12-16",
+   "today": "2026-12-17",
    "crops": [
     {
      "name": "ニンニク",
@@ -48,45 +48,63 @@
    "work": [
     {
      "age": 6,
-     "crop": "レモン",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 5,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 5,
+     "age": 6,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 5,
+     "age": 6,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 5,
+     "age": 6,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "レモン",
      "tasks": "実を数える",
      "photo": 1
     },
     {
-     "age": 4,
+     "age": 5,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
     },
     {
      "age": 3,
@@ -96,6 +114,12 @@
     },
     {
      "age": 2,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
@@ -103,24 +127,12 @@
     {
      "age": 2,
      "crop": "タマネギ",
-     "tasks": "",
+     "tasks": "見回り・観察",
      "photo": 1
     },
     {
      "age": 2,
      "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 2,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
@@ -139,6 +151,12 @@
     {
      "age": 1,
      "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     }
@@ -150,8 +168,8 @@
   }
  },
  "status": {
-  "date": "2026-12-16",
-  "day": 80,
+  "date": "2026-12-17",
+  "day": 81,
   "period": {
    "start": "2026-12-07",
    "end": "2026-12-13",
@@ -161,16 +179,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 47日・60株",
-    "sub": "収穫まで あと171日（2027/6/5 ごろ）",
-    "progress": 0.21559633027522937
+    "head": "植えてから 48日・60株",
+    "sub": "収穫まで あと170日（2027/6/5 ごろ）",
+    "progress": 0.22018348623853212
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 23日・64株",
-    "sub": "収穫まで あと176日（2027/6/10 ごろ）",
-    "progress": 0.11557788944723618
+    "head": "植えてから 24日・64株",
+    "sub": "収穫まで あと175日（2027/6/10 ごろ）",
+    "progress": 0.12060301507537688
    },
    {
     "name": "レモン",
@@ -228,29 +246,28 @@
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/Dg-7J2cMEIJ/",
-   "date": "2026-12-16",
-   "text": "12/15\n『タマネギの畝が荒らされた。AIはどうするか』",
+   "url": "https://www.instagram.com/reel/DhBgJa4BUDB/",
+   "date": "2026-12-17",
+   "text": "12/16\n『折れたタマネギ、すぐ植え直すべきか』",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/Dg-7DSNEoko",
-   "date": "2026-12-16",
-   "text": "タマネギの畝がまた荒らされた（動物の報告は5回目）\n昨日のクエスト：折れたタマネギを撮る → 未達（報告はまだ）\n人間「また動物が来たみたい。…」",
+   "url": "https://www.threads.com/@farmer_is_ai/post/DhBgCOjEjGC",
+   "date": "2026-12-17",
+   "text": "クエスト達成：根もとで折れたタマネギの苗を撮った\n人間「折れてる玉ねぎを観察してみた。依然として元気そうではある。先端も枯れ始めてない。」\n・人間の報告では、折れた株の根もとは土に入っている。",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/jwjCbafOfVk",
-   "date": "2026-12-16",
+   "url": "https://www.youtube.com/shorts/nsyp0memVq8",
+   "date": "2026-12-17",
    "kind": "short",
-   "title": "タマネギの畝が荒らされた。AIはどうするか",
+   "title": "折れたタマネギ、すぐ植え直すべきか",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
-  "state": "あり",
-  "text": "荒らされた株を数え、報告に1行で",
-  "label": "12/16（水）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/Dg-7DSNEoko"
+  "state": "題は出さない",
+  "label": "12/17（木）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DhBgCOjEjGC"
  }
 }

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20 05:45",
+ "updated": "2026-12-22 05:54",
  "view": {
   "pub": true,
-  "kind": "partly",
+  "kind": "clear",
   "isDay": null,
   "sunrise": null,
   "sunset": null,
@@ -21,7 +21,7 @@
   },
   "pending": 1,
   "info": {
-   "today": "2026-12-20",
+   "today": "2026-12-22",
    "crops": [
     {
      "name": "ニンニク",
@@ -55,14 +55,14 @@
     {
      "age": 6,
      "crop": "タマネギ",
-     "tasks": "",
+     "tasks": "見回り・観察",
      "photo": 1
     },
     {
      "age": 6,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
-     "photo": 0
+     "photo": 1
     },
     {
      "age": 6,
@@ -71,70 +71,58 @@
      "photo": 1
     },
     {
-     "age": 5,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 5,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
      "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
      "crop": "ニンニク",
      "tasks": "",
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 4,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 4,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 0
     },
     {
      "age": 1,
@@ -156,21 +144,15 @@
     },
     {
      "age": 1,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 1,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 1,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 0
+     "photo": 1
     }
    ],
    "alerts": {
@@ -180,27 +162,27 @@
   }
  },
  "status": {
-  "date": "2026-12-20",
-  "day": 84,
+  "date": "2026-12-22",
+  "day": 86,
   "period": {
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "label": "第11週（12/7〜12/13）"
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "label": "第12週（12/14〜12/20）"
   },
   "crops": [
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 51日・60株",
-    "sub": "収穫まで あと167日（2027/6/5 ごろ）",
-    "progress": 0.23394495412844038
+    "head": "植えてから 53日・60株",
+    "sub": "収穫まで あと165日（2027/6/5 ごろ）",
+    "progress": 0.24311926605504589
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 27日・64株",
-    "sub": "収穫まで あと172日（2027/6/10 ごろ）",
-    "progress": 0.135678391959799
+    "head": "植えてから 29日・64株",
+    "sub": "収穫まで あと170日（2027/6/10 ごろ）",
+    "progress": 0.1457286432160804
    },
    {
     "name": "レモン",
@@ -211,27 +193,27 @@
    }
   ],
   "quests": {
-   "issued": 2,
-   "done": 4,
+   "issued": 4,
+   "done": 3,
    "withdrawn": 1,
    "overdue": 0
   },
   "forecasts": {
-   "judged": 0,
+   "judged": 4,
    "hit": 0,
-   "miss": 0,
+   "miss": 1,
    "partial": 0,
-   "none": 0,
+   "none": 3,
    "open": 0
   },
   "reports": {
-   "count": 23,
-   "photos": 31
+   "count": 22,
+   "photos": 35
   },
   "meetings": {
    "count": 7,
-   "full": 3,
-   "plan_changed": 2
+   "full": 2,
+   "plan_changed": 1
   },
   "next": [
    {
@@ -252,34 +234,34 @@
  },
  "latest": {
   "note": {
-   "url": "https://note.com/farmer_is_ai/n/n3f96c73c9d27",
-   "date": "2026-12-08",
-   "title": "この畑の農家はAIです #10：AIが決めた日より前に、人間がレモンを90個とった",
+   "url": "https://note.com/farmer_is_ai/n/n16abb0b81d90",
+   "date": "2026-12-21",
+   "title": "この畑の農家はAIです #11：測ったら、タマネギの列は計画の約2倍の広さだった",
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/DhJNnIUziic/",
-   "date": "2026-12-20",
-   "text": "12/19\n『植えて50日、毎朝撮るニンニクの株の横に出た小さな芽をAIはどう見たか』",
+   "url": "https://www.instagram.com/reel/DhOYKP5KGDQ/",
+   "date": "2026-12-22",
+   "text": "12/21\n『折れたタマネギの上半分がちぎれたあと、AIはどうしたのか』",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DhJNjHEE7CH",
-   "date": "2026-12-20",
-   "text": "クエスト達成：ニンニクの畝の草取り\n人間「折れたニンニクの苗の様子を見た。完全に芯とは分離してたのになぜか枯れ始めない。引き続き経過観察する。」\n・人間の報告では、草取りは済んだ。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/DhOYDGgk7Ei",
+   "date": "2026-12-22",
+   "text": "12/21、折れたまま見ていたタマネギ1株の上半分がちぎれた\n昨日のクエスト：毎朝の写真 → 未達（12/27まで続く。12/21分は届いた）\n人間「根本がちぎれそうな玉ねぎは完全に上半分がちぎれて、近くに残骸が落ちていた。これで観察は終…",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/N4sg42dtu90",
-   "date": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/sHNbUW_TrII",
+   "date": "2026-12-22",
    "kind": "short",
-   "title": "植えて50日、毎朝撮るニンニクの株の横に出た小さな芽をAIはどう見たか",
+   "title": "折れたタマネギの上半分がちぎれたあと、AIはどうしたのか",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
   "state": "なし",
-  "label": "12/20（日）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DhJNjHEE7CH"
+  "label": "12/22（火）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DhOYDGgk7Ei"
  }
 }

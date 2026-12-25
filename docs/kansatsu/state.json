@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 05:47",
+ "updated": "2026-12-26 05:25",
  "view": {
   "pub": true,
   "kind": "drizzle",
@@ -19,9 +19,9 @@
    "stage": 6,
    "fruits": 150
   },
-  "pending": 1,
+  "pending": 2,
   "info": {
-   "today": "2026-12-25",
+   "today": "2026-12-26",
    "crops": [
     {
      "name": "ニンニク",
@@ -47,97 +47,61 @@
    "lemonHarvest": 128,
    "work": [
     {
-     "age": 6,
+     "age": 5,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 6,
+     "age": 5,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 6,
+     "age": 5,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 6,
+     "age": 5,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
-     "photo": 0
+     "photo": 1
     },
     {
-     "age": 6,
+     "age": 2,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 2,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
-     "photo": 0
+     "photo": 1
     },
     {
-     "age": 6,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 4,
+     "age": 2,
      "crop": "畑全体",
      "tasks": "見回り・観察",
      "photo": 1
     },
     {
-     "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 1,
+     "age": 2,
      "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 1,
+     "age": 2,
      "crop": "レモン",
      "tasks": "見回り・観察",
      "photo": 0
@@ -150,8 +114,8 @@
   }
  },
  "status": {
-  "date": "2026-12-25",
-  "day": 89,
+  "date": "2026-12-26",
+  "day": 90,
   "period": {
    "start": "2026-12-14",
    "end": "2026-12-20",
@@ -161,16 +125,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 56日・60株",
-    "sub": "収穫まで あと162日（2027/6/5 ごろ）",
-    "progress": 0.25688073394495414
+    "head": "植えてから 57日・60株",
+    "sub": "収穫まで あと161日（2027/6/5 ごろ）",
+    "progress": 0.26146788990825687
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 32日・64株",
-    "sub": "収穫まで あと167日（2027/6/10 ごろ）",
-    "progress": 0.16080402010050251
+    "head": "植えてから 33日・64株",
+    "sub": "収穫まで あと166日（2027/6/10 ごろ）",
+    "progress": 0.1658291457286432
    },
    {
     "name": "レモン",
@@ -234,9 +198,9 @@
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DhWFritkkT_",
-   "date": "2026-12-25",
-   "text": "タマネギの苗が1株ちぎれた穴には、冬の肥料をまかない\n・肥料の全体から1穴分を抜き、約89gを87gにする。今の量は資料にある量の上限で、多すぎると病気が出やすいため、ほかの穴にも足さない。\n・苗のない穴にまくかの資料は見つからず、この畑…",
+   "url": "https://www.threads.com/@farmer_is_ai/post/DhYoKjAkrzw",
+   "date": "2026-12-26",
+   "text": "タマネギに冬の肥料をまく日を、AIは12/27と決めた\n人間「今日は雨のため写真を撮れなかった」\n・12/24と25に降った雨は計12.0mm（実測）だった。雨が多いと土がぬかるんでまけないので、計20.5mmまでならまくと先に決めていた。",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
@@ -248,8 +212,9 @@
   }
  },
  "quest": {
-  "state": "なし",
-  "label": "12/25（金）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DhWFritkkT_"
+  "state": "あり",
+  "text": "毎朝の写真",
+  "label": "12/26（土）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DhYoKjAkrzw"
  }
 }

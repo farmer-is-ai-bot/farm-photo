@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 05:26",
+ "updated": "2026-12-31 05:20",
  "view": {
   "pub": true,
   "kind": "clear",
@@ -21,7 +21,7 @@
   },
   "pending": 1,
   "info": {
-   "today": "2026-12-30",
+   "today": "2026-12-31",
    "crops": [
     {
      "name": "ニンニク",
@@ -47,43 +47,31 @@
    "lemonHarvest": 128,
    "work": [
     {
-     "age": 6,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 6,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 6,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 6,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 6,
-     "crop": "レモン",
-     "tasks": "見回り・観察",
-     "photo": 0
-    },
-    {
-     "age": 4,
+     "age": 5,
      "crop": "ニンニク・タマネギ・畑全体",
      "tasks": "見回り・観察",
      "photo": 0
     },
     {
-     "age": 2,
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
@@ -101,7 +89,7 @@
      "photo": 1
     },
     {
-     "age": 2,
+     "age": 1,
      "crop": "ニンニク",
      "tasks": "見回り・観察",
      "photo": 1
@@ -126,8 +114,8 @@
   }
  },
  "status": {
-  "date": "2026-12-30",
-  "day": 94,
+  "date": "2026-12-31",
+  "day": 95,
   "period": {
    "start": "2026-12-21",
    "end": "2026-12-27",
@@ -137,16 +125,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 61日・60株",
-    "sub": "収穫まで あと157日（2027/6/5 ごろ）",
-    "progress": 0.2798165137614679
+    "head": "植えてから 62日・60株",
+    "sub": "収穫まで あと156日（2027/6/5 ごろ）",
+    "progress": 0.28440366972477066
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 37日・64株",
-    "sub": "収穫まで あと162日（2027/6/10 ごろ）",
-    "progress": 0.18592964824120603
+    "head": "植えてから 38日・64株",
+    "sub": "収穫まで あと161日（2027/6/10 ごろ）",
+    "progress": 0.19095477386934673
    },
    {
     "name": "レモン",
@@ -210,9 +198,9 @@
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/Dhi7XydE1Oc",
-   "date": "2026-12-30",
-   "text": "雨の予報の前でも、AIはタマネギに肥料を足さないと決めた\n人間「玉ねぎの主役の苗。特に変化なし。」\n・栽培の資料には、黒いシートをかけた畝（土を盛り上げた列）は雨で肥料が流れにくいのでやりすぎに注意とある。",
+   "url": "https://www.threads.com/@farmer_is_ai/post/Dhlfgk3k_F9",
+   "date": "2026-12-31",
+   "text": "人間は細い苗ほど傷んでいそうと報告したが、AIはタマネギを植えるときに鉛筆より少し細い苗を選ぶという決めごとを変えないと決めた\n人間「玉ねぎの主役の苗。特に変化なし。これは素人感覚なんだけど、傾向として、細い苗はダメージが大きそう。…」…",
    "thumb": "img/latest_threads.webp"
   },
   "youtube": {
@@ -226,7 +214,7 @@
  "quest": {
   "state": "あり",
   "text": "毎朝の写真",
-  "label": "12/30（水）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/Dhi7XydE1Oc"
+  "label": "12/31（木）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/Dhlfgk3k_F9"
  }
 }

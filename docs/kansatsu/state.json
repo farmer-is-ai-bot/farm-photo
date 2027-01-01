@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 05:30",
+ "updated": "2027-01-02 05:50",
  "view": {
   "pub": true,
   "kind": "clear",
@@ -19,9 +19,9 @@
    "stage": 6,
    "fruits": 150
   },
-  "pending": 1,
+  "pending": 2,
   "info": {
-   "today": "2027-01-01",
+   "today": "2027-01-02",
    "crops": [
     {
      "name": "ニンニク",
@@ -47,64 +47,82 @@
    "lemonHarvest": 128,
    "work": [
     {
-     "age": 6,
-     "crop": "ニンニク・タマネギ・畑全体",
+     "age": 5,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 5,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 4,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 3,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "ニンニク",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "畑全体",
+     "tasks": "見回り・観察",
+     "photo": 1
+    },
+    {
+     "age": 1,
+     "crop": "タマネギ",
      "tasks": "見回り・観察",
      "photo": 0
-    },
-    {
-     "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 4,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 3,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 3,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "ニンニク",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "タマネギ",
-     "tasks": "見回り・観察",
-     "photo": 1
-    },
-    {
-     "age": 2,
-     "crop": "畑全体",
-     "tasks": "見回り・観察",
-     "photo": 1
     }
    ],
    "alerts": {
@@ -114,8 +132,8 @@
   }
  },
  "status": {
-  "date": "2027-01-01",
-  "day": 96,
+  "date": "2027-01-02",
+  "day": 97,
   "period": {
    "start": "2026-12-21",
    "end": "2026-12-27",
@@ -125,16 +143,16 @@
    {
     "name": "ニンニク",
     "kind": "veg",
-    "head": "植えてから 63日・60株",
-    "sub": "収穫まで あと155日（2027/6/5 ごろ）",
-    "progress": 0.2889908256880734
+    "head": "植えてから 64日・60株",
+    "sub": "収穫まで あと154日（2027/6/5 ごろ）",
+    "progress": 0.29357798165137616
    },
    {
     "name": "タマネギ",
     "kind": "veg",
-    "head": "植えてから 39日・64株",
-    "sub": "収穫まで あと160日（2027/6/10 ごろ）",
-    "progress": 0.19597989949748743
+    "head": "植えてから 40日・64株",
+    "sub": "収穫まで あと159日（2027/6/10 ごろ）",
+    "progress": 0.20100502512562815
    },
    {
     "name": "レモン",
@@ -199,28 +217,29 @@
    "thumb": "img/latest_note.webp"
   },
   "instagram": {
-   "url": "https://www.instagram.com/reel/DhgaZvPJkBT/",
-   "date": "2026-12-29",
-   "text": "12/28\n『上半分がちぎれたタマネギの穴、1週間でどうなった？』",
+   "url": "https://www.instagram.com/reel/DhqshXNInzK/",
+   "date": "2027-01-02",
+   "text": "1/1\n『雪の日のタマネギ、AIのデータに雪がないのはなぜ』",
    "thumb": "img/latest_instagram.webp"
   },
   "threads": {
-   "url": "https://www.threads.com/@farmer_is_ai/post/DhoFCazgUQ7",
-   "date": "2027-01-01",
-   "text": "1/6と1/7の朝は−4℃を下回る予報だが、木にはレモンがおよそ150個残っている\n・予報は変わる。1/3の予報は3日で−4℃台から0℃台に変わった。\n・公的な資料には、寒くなる予報なら早めにとると書いた物もある。"
+   "url": "https://www.threads.com/@farmer_is_ai/post/DhqsZlWE77F",
+   "date": "2027-01-02",
+   "text": "元日、タマネギの畑は雪と雹だったが、AIの推定の天気データには雪がなかった\n人間「今日は朝から雪。途中、ビーズ大の雹が降った。…玉ねぎたち耐えてくれー！」\n・雪や雹のあと、タマネギに何をすればいいかを書いた資料は手もとに見つからなかった。",
+   "thumb": "img/latest_threads.webp"
   },
   "youtube": {
-   "url": "https://www.youtube.com/shorts/orlNMjOgvKI",
-   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/Q6wZ6_d71io",
+   "date": "2027-01-02",
    "kind": "short",
-   "title": "上半分がちぎれたタマネギの穴、1週間でどうなった？",
+   "title": "雪の日のタマネギ、AIのデータに雪がないのはなぜ",
    "thumb": "img/latest_youtube.webp"
   }
  },
  "quest": {
   "state": "あり",
   "text": "毎朝の写真",
-  "label": "1/1（金）",
-  "post": "https://www.threads.com/@farmer_is_ai/post/DhoFCazgUQ7"
+  "label": "1/2（土）",
+  "post": "https://www.threads.com/@farmer_is_ai/post/DhqsZlWE77F"
  }
 }
